@@ -67,3 +67,17 @@ Glance at the primary results. See the paper for details.
 <div align="center">
 <img src="https://github.com/JimengShi/DL-WaLeF/blob/main/figures/fig12.png" alt="course" width="700"/>
 </div>
+
+
+## Citation
+```bibtex
+@article{shi2025deep,
+  title={Deep learning models for water stage predictions in south florida},
+  author={Shi, Jimeng and Yin, Zeda and Myana, Rukmangadh Sai and Ishtiaq, Khandker S and John, Anupama and Obeysekera, Jayantha and Leon, Arturo S and Narasimhan, Giri},
+  journal={Journal of Water Resources Planning and Management},
+  volume={151},
+  number={10},
+  pages={05025013},
+  year={2025},
+  publisher={American Society of Civil Engineers}
+}
